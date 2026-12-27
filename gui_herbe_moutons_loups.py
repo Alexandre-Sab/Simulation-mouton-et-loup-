@@ -17,7 +17,7 @@ couleurs_monde = ["#625933", "#88795D", "#A4A477", "#70793B", "#459f1D", "#63C42
                   "#149414"]  # "#47572E", "#384621"
 
 
-def animation_sprite(liste_animaux, liste_sprites):
+def animation_sprite(liste_animaux, liste_sprites, l_case=None, h_case=None):
     for time in range(20):
         for i in range(liste_animaux):
             animal = liste_animaux[i]
